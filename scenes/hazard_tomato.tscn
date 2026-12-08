@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c1aheegilf6b3"]
+
+[ext_resource type="Script" uid="uid://dv7lgdou2t24u" path="res://scenes/hazard.gd" id="1_hv4g0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jy4o1"]
+radius = 3.0
+
+[node name="HazardTomato" type="Area2D" unique_id=97870993]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_hv4g0")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1715914095]
+offset_left = -4.0
+offset_top = -4.0
+offset_right = 4.0
+offset_bottom = 4.0
+color = Color(0.8392157, 0.19607843, 0.18039216, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=994989154]
+shape = SubResource("CircleShape2D_jy4o1")

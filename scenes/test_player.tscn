@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://ltg0vvwokmsy"]
+
+[ext_resource type="Script" uid="uid://dg0wew0jb02c0" path="res://scenes/test_player.gd" id="1_0ax77"]
+[ext_resource type="PackedScene" uid="uid://b51imjxajj5ra" path="res://scenes/player.tscn" id="1_e7mys"]
+
+[node name="Node2D" type="Node2D" unique_id=194254067]
+script = ExtResource("1_0ax77")
+
+[node name="Wall" type="ColorRect" parent="." unique_id=1901899503]
+offset_right = 320.0
+offset_bottom = 30.0
+color = Color(0.16470589, 0.101960786, 0.23921569, 1)
+
+[node name="Floor" type="ColorRect" parent="." unique_id=1740942997]
+offset_top = 30.0
+offset_right = 320.0
+offset_bottom = 150.0
+color = Color(0.5411765, 0.3529412, 0.20392157, 1)
+
+[node name="Edge" type="ColorRect" parent="." unique_id=569264906]
+offset_top = 150.0
+offset_right = 320.0
+offset_bottom = 156.0
+color = Color(0.8509804, 0.69803923, 0.37254903, 1)
+
+[node name="Audience" type="ColorRect" parent="." unique_id=2146222208]
+offset_top = 156.0
+offset_right = 320.0
+offset_bottom = 180.0
+
+[node name="Player" parent="." unique_id=1534265688 instance=ExtResource("1_e7mys")]
+position = Vector2(160, 100)
