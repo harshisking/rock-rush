@@ -4,6 +4,12 @@ const HAZARDS := [preload("res://scenes/hazard_tomato.tscn"), preload("res://sce
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	GameState.level_started.connect(func(l): print("level started: ", l))
+	GameState.level_completed.connect(func(l): print("level completed: ", l))
+	GameState.player_died.connect(func(): print("player died"))
+	GameState.game_won.connect(func(): print("game won"))
+	GameState.lives_changed.connect(func(n): print("lives: ", n))
+	GameState.start_level(11)
 	var timer := Timer.new()
 	timer.wait_time = 1.0
 	timer.autostart = true

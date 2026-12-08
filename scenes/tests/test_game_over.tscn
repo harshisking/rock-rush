@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://e2o2xh2p16et"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jy4o1"]
+font_size = 26
+
+[node name="TestGameOver" type="Node2D" unique_id=1820831898]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=160110596]
+offset_right = 320.0
+offset_bottom = 180.0
+
+[node name="Label" type="Label" parent="." unique_id=1174408521]
+modulate = Color(1, 0, 0, 1)
+self_modulate = Color(1, 0, 0, 1)
+offset_right = 138.0
+offset_bottom = 37.0
+text = "Game Over"
+label_settings = SubResource("LabelSettings_jy4o1")
