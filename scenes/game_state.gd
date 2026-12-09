@@ -27,6 +27,7 @@ signal request_screen_shake(strength:float, duration:float)
 
 
 func start_level(level:int)->void:
+	Engine.time_scale = 1
 	selected_level = level
 	volume = selected_level
 	lives = START_LIVES

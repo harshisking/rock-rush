@@ -21,8 +21,11 @@ func _physics_process(delta: float) -> void:
 func take_hit() -> void:
 	if invincible:
 		return
-	invincible = true  
-	# print("Ouch!")     # debug thingy, delete later
+	invincible = true
+	
+	Engine.time_scale = 0.05
+	await get_tree().create_timer(0.05, true, false, true).timeout
+	Engine.time_scale = 1
 	var gs = get_node_or_null("/root/GameState")
 	gs.request_screen_shake.emit(2.0, 0.2)
 	
