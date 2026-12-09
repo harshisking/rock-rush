@@ -1,6 +1,8 @@
 extends Node2D
 
-const HAZARDS := [preload("res://scenes/hazard_tomato.tscn"), preload("res://scenes/hazard_drumstick.tscn"), preload("res://scenes/hazard_poison.tscn")]
+const TOMATO := preload("res://scenes/hazard_tomato.tscn")
+const DRUMSTICK := preload("res://scenes/hazard_drumstick.tscn")
+const POISON := preload("res://scenes/hazard_poison.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -17,7 +19,10 @@ func _ready() -> void:
 	add_child(timer)
 
 func _spawn() -> void:
-	var h = HAZARDS.pick_random().instantiate()
+	var hazards = GameState.get_allowed_hazards(GameState.volume).pick_random()
+	var hazard_dict := {"tomato":TOMATO, "drumstick":DRUMSTICK, "poison":POISON}
+	
+	var h = hazard_dict[hazards].instantiate()
 	h.setup(60)
 	h.position = Vector2(randf_range(10,310), 150)
 	add_child(h)

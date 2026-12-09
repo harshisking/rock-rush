@@ -97,5 +97,13 @@ func _finish_level()->void:
 		game_won.emit()
 	else:
 		level_completed.emit(selected_level)
-	
-	
+
+
+func get_allowed_hazards(level:int)-> Array:
+	match level:
+		1,2,3:
+			return ["tomato"]
+		4,5,6:
+			return["tomato","drumstick"]
+		_:
+			return ["tomato","drumstick","poison"]

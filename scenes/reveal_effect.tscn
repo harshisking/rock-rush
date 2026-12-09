@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cmp07ct3s6jg5"]
+
+[ext_resource type="Script" uid="uid://cafscn65eksxk" path="res://scenes/reveal_effect.gd" id="1_8vibr"]
+
+[node name="RevealEffect" type="CanvasLayer" unique_id=1879624230]
+script = ExtResource("1_8vibr")
+
+[node name="Flash" type="ColorRect" parent="." unique_id=1053600811]
+offset_right = 320.0
+offset_bottom = 180.0
+mouse_filter = 2
+color = Color(1, 0.23921569, 0.3019608, 1)

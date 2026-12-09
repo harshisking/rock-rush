@@ -21,12 +21,13 @@ func _physics_process(delta: float) -> void:
 func take_hit() -> void:
 	if invincible:
 		return
-	invincible = true  # Player will not be hit until the following code executes
+	invincible = true  
 	# print("Ouch!")     # debug thingy, delete later
 	var gs = get_node_or_null("/root/GameState")
+	gs.request_screen_shake.emit(2.0, 0.2)
 	
 	if gs:
-		gs.damage_player(1) # Calls damage_player function from GameState
+		gs.damage_player(1) 
 		
 	var tween := create_tween().set_loops(5)
 	tween.tween_property(sprite, "modulate:a", 0.2, 0.1)
