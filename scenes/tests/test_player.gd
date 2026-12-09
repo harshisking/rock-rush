@@ -11,7 +11,7 @@ func _ready() -> void:
 	GameState.player_died.connect(func(): print("player died"))
 	GameState.game_won.connect(func(): print("game won"))
 	GameState.lives_changed.connect(func(n): print("lives: ", n))
-	GameState.start_level(11)
+	GameState.start_level(3)
 	var timer := Timer.new()
 	timer.wait_time = 1.0
 	timer.autostart = true
@@ -30,3 +30,7 @@ func _spawn() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
+	
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and event.keycode == KEY_H:
+		AudioManager.play_sfx("hit")

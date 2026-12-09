@@ -11,14 +11,19 @@ config_version=5
 [application]
 
 config/name="Rock Rush"
-run/main_scene="uid://ltg0vvwokmsy"
+run/main_scene="uid://bx2cicpbtw38n"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="uid://wfo8bkxu30gm"
 
 [autoload]
 
 GameState="*uid://dwj7fftjdb1g8"
 Flow="*uid://bagasbw0p44x3"
+AudioManager="*uid://c7efc318l0adc"
 
 [display]
 

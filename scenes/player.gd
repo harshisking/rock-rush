@@ -28,6 +28,7 @@ func take_hit() -> void:
 	Engine.time_scale = 1
 	var gs = get_node_or_null("/root/GameState")
 	gs.request_screen_shake.emit(2.0, 0.2)
+	AudioManager.play_sfx("hit")
 	
 	if gs:
 		gs.damage_player(1) 
