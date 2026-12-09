@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://4kaymx52sebe"]
+
+[ext_resource type="Script" uid="uid://bsxi2150paojl" path="res://scenes/game_over.gd" id="1_wqhvx"]
+[ext_resource type="FontFile" uid="uid://w2ifq4061ees" path="res://fonts/PressStart2P-Regular.ttf" id="1_xeevv"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jy4o1"]
+font_size = 26
+
+[node name="GameOver" type="Node2D" unique_id=1820831898]
+script = ExtResource("1_wqhvx")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=160110596]
+offset_right = 320.0
+offset_bottom = 180.0
+color = Color(0.0627451, 0.050980393, 0.105882354, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1174408521]
+modulate = Color(1, 0, 0, 1)
+self_modulate = Color(1, 0, 0, 1)
+offset_top = 40.0
+offset_right = 320.0
+offset_bottom = 66.0
+theme_override_fonts/font = ExtResource("1_xeevv")
+text = "GAME OVER"
+label_settings = SubResource("LabelSettings_jy4o1")
+horizontal_alignment = 1
+
+[node name="FinalScoreLabel" type="Label" parent="." unique_id=274922546]
+offset_top = 72.0
+offset_right = 320.0
+offset_bottom = 88.0
+theme_override_fonts/font = ExtResource("1_xeevv")
+theme_override_font_sizes/font_size = 8
+text = "FINAL SCORE: 0"
+horizontal_alignment = 1
+
+[node name="RetryButton" type="Button" parent="." unique_id=1664219627]
+offset_left = 100.0
+offset_top = 98.0
+offset_right = 220.0
+offset_bottom = 129.0
+theme_override_fonts/font = ExtResource("1_xeevv")
+theme_override_font_sizes/font_size = 8
+text = "RETRY"
+
+[node name="LevelSelectButton" type="Button" parent="." unique_id=459103675]
+offset_left = 100.0
+offset_top = 132.0
+offset_right = 220.0
+offset_bottom = 156.0
+theme_override_fonts/font = ExtResource("1_xeevv")
+theme_override_font_sizes/font_size = 8
+text = "LEVEL SELECT"
