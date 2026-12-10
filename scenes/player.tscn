@@ -1,21 +1,41 @@
 [gd_scene format=3 uid="uid://b51imjxajj5ra"]
 
 [ext_resource type="Script" uid="uid://civl61t4b7fjt" path="res://scenes/player.gd" id="1_3vyb7"]
+[ext_resource type="Texture2D" uid="uid://cxfvgiplug575" path="res://art/player_right.png" id="2_g2els"]
+[ext_resource type="Texture2D" uid="uid://dq4yyfi1akgea" path="res://art/player_left.png" id="2_qhqgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jy4o1"]
-size = Vector2(8, 8)
+size = Vector2(30, 26)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jy4o1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_qhqgy")
+}],
+"loop": 1,
+"name": &"left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_g2els")
+}],
+"loop": 1,
+"name": &"right",
+"speed": 5.0
+}]
 
 [node name="Player" type="CharacterBody2D" unique_id=1534265688]
 collision_layer = 2
 script = ExtResource("1_3vyb7")
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=2087209378]
-unique_name_in_owner = true
-offset_left = -6.0
-offset_top = -6.0
-offset_right = 6.0
-offset_bottom = 6.0
-color = Color(1, 0.23921569, 0.54509807, 1)
-
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1304653510]
 shape = SubResource("RectangleShape2D_jy4o1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2065727583]
+unique_name_in_owner = true
+position = Vector2(0, -2.842171e-14)
+scale = Vector2(0.04101563, 0.03515625)
+sprite_frames = SubResource("SpriteFrames_jy4o1")
+animation = &"right"

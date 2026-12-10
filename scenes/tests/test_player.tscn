@@ -40,3 +40,4 @@ position = Vector2(160, 90)
 [node name="HUD" parent="." unique_id=1502186204 instance=ExtResource("4_ws70o")]
 
 [node name="RevealEffect" parent="." unique_id=1879624230 instance=ExtResource("5_gkii3")]
+visible = false

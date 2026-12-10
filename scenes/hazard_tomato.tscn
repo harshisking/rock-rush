@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://burqdl544hwtp" path="res://art/tomato.png" id="2_kr2om"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_jy4o1"]
-radius = 4.0
+radius = 7.0
 
 [node name="HazardTomato" type="Area2D" unique_id=97870993]
 collision_layer = 4
@@ -12,7 +12,7 @@ collision_mask = 2
 script = ExtResource("1_hv4g0")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1853572335]
-scale = Vector2(0.625, 0.625)
+scale = Vector2(0.5625, 0.625)
 texture = ExtResource("2_kr2om")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=994989154]

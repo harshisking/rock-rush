@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://df7f28ths2ms6" path="res://art/posion.png" id="2_wqrab"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_wqrab"]
-radius = 5.0
+radius = 8.062258
 
 [node name="HazardPoison" type="Area2D" unique_id=97870993]
 collision_layer = 4
@@ -13,7 +13,6 @@ script = ExtResource("1_652rt")
 speed_factor = 0.7
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=856336682]
-scale = Vector2(0.62499994, 0.62499994)
 texture = ExtResource("2_wqrab")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=994989154]

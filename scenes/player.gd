@@ -4,18 +4,25 @@ extends CharacterBody2D
 var invincible := false
 var speed_multiplier := 1.0
 var slow_id = 0
-@onready var sprite: ColorRect = %ColorRect # Placeholder, change for the asset
+@onready var sprite: AnimatedSprite2D = %AnimatedSprite2D #we got the asset broo
 
 const MIN_POS := Vector2(8,36)
 const MAX_POS := Vector2(312, 144)
 
 func _ready() -> void:
+	sprite.play("right") # Default face
 	add_to_group("player")
 
 func _physics_process(delta: float) -> void:
 	var dir := Input.get_vector("move_left", "move_right", "move_up", "move_down") # Direction
 	velocity = dir * speed * speed_multiplier
 	move_and_slide()
+	
+	if dir.x > 0:
+		sprite.play("right")
+	elif dir.x < 0:
+		sprite.play("left")
+	
 	global_position = global_position.clamp(MIN_POS, MAX_POS)
 
 func take_hit() -> void:
