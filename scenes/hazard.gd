@@ -23,6 +23,7 @@ func _dodged() -> void:
 	var gs = get_node_or_null("/root/GameState") # getting game state safely
 	if gs:
 		gs.add_score(25) # Calling add_score from game state
+	AudioManager.play_sfx("dodge")
 	queue_free() # Ending the hazard
 
 func _on_body_entered(body: Node) -> void:
