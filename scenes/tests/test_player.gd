@@ -11,7 +11,7 @@ func _ready() -> void:
 	GameState.player_died.connect(func(): print("player died"))
 	GameState.game_won.connect(func(): print("game won"))
 	GameState.lives_changed.connect(func(n): print("lives: ", n))
-	GameState.start_level(3)
+	GameState.start_level(9)
 	var timer := Timer.new()
 	timer.wait_time = 1.0
 	timer.autostart = true
