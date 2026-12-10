@@ -8,6 +8,7 @@ const SOUNDS := {
 	"reveal11": "res://audio/sfx_reveal11.wav",
 	"died": "res://audio/sfx_died.wav",
 	"win": "res://audio/sfx_win.wav",
+	"completed":"res://audio/sfx_completed.wav"
 }
 const MUSIC_PATH := "res://audio/main_music.ogg"
 const SOUND_POOL_SIZE := 6
@@ -71,7 +72,7 @@ func _on_level_started(_level:int)->void:
 func _on_level_completed(level:int)->void:
 	if level < 10:
 		stop_music()
-		play_sfx("win") #Placeholder
+		play_sfx("completed") 
 
 func _on_player_died()->void:
 	stop_music()
