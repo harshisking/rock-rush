@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://2wja8u64q0kf"]
 
 [ext_resource type="Script" uid="uid://bwo60ky8mnbih" path="res://scenes/hazard_poison.gd" id="1_652rt"]
+[ext_resource type="Texture2D" uid="uid://df7f28ths2ms6" path="res://art/posion.png" id="2_wqrab"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_wqrab"]
-size = Vector2(8, 8)
+[sub_resource type="CircleShape2D" id="CircleShape2D_wqrab"]
+radius = 5.0
 
 [node name="HazardPoison" type="Area2D" unique_id=97870993]
 collision_layer = 4
@@ -11,14 +12,9 @@ collision_mask = 2
 script = ExtResource("1_652rt")
 speed_factor = 0.7
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1715914095]
-unique_name_in_owner = true
-light_mask = 0
-offset_left = -4.0
-offset_top = -4.0
-offset_right = 4.0
-offset_bottom = 4.0
-color = Color(0.08799992, 0.66, 0, 1)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=856336682]
+scale = Vector2(0.62499994, 0.62499994)
+texture = ExtResource("2_wqrab")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=994989154]
-shape = SubResource("RectangleShape2D_wqrab")
+shape = SubResource("CircleShape2D_wqrab")

@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cv1lbsndqulw0"]
+
+[ext_resource type="FontFile" uid="uid://w2ifq4061ees" path="res://fonts/PressStart2P-Regular.ttf" id="1_ahhtf"]
+[ext_resource type="Script" uid="uid://cn7npxtqij53e" path="res://scenes/hud.gd" id="1_oo0fn"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1502186204]
+script = ExtResource("1_oo0fn")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1682199657]
+offset_left = 240.0
+offset_top = 2.0
+offset_right = 309.0
+offset_bottom = 51.0
+theme_override_fonts/font = ExtResource("1_ahhtf")
+theme_override_font_sizes/font_size = 8
+text = "SCORE:  0
+"
+
+[node name="LevelLabel" type="Label" parent="." unique_id=109124758]
+offset_left = 8.0
+offset_top = 2.0
+offset_right = 77.0
+offset_bottom = 51.0
+theme_override_fonts/font = ExtResource("1_ahhtf")
+theme_override_font_sizes/font_size = 8
+text = "LEVEL: 1
+"
+
+[node name="TimerLabel" type="Label" parent="." unique_id=717604190]
+offset_left = 128.0
+offset_top = 2.0
+offset_right = 200.0
+offset_bottom = 51.0
+theme_override_fonts/font = ExtResource("1_ahhtf")
+theme_override_font_sizes/font_size = 8
+text = "Timer: 30
+"

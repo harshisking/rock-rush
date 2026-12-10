@@ -27,6 +27,7 @@ signal request_screen_shake(strength:float, duration:float)
 
 
 func start_level(level:int)->void:
+	Engine.time_scale = 1
 	selected_level = level
 	volume = selected_level
 	lives = START_LIVES
@@ -97,5 +98,13 @@ func _finish_level()->void:
 		game_won.emit()
 	else:
 		level_completed.emit(selected_level)
-	
-	
+
+
+func get_allowed_hazards(level:int)-> Array:
+	match level:
+		1,2,3:
+			return ["tomato"]
+		4,5,6:
+			return["tomato","drumstick"]
+		_:
+			return ["tomato","drumstick","poison"]

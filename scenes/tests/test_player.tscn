@@ -2,6 +2,9 @@
 
 [ext_resource type="Script" uid="uid://dg0wew0jb02c0" path="res://scenes/tests/test_player.gd" id="1_16x7c"]
 [ext_resource type="PackedScene" uid="uid://b51imjxajj5ra" path="res://scenes/player.tscn" id="2_6rgxd"]
+[ext_resource type="PackedScene" uid="uid://cus5jgwey8sjn" path="res://scenes/shake_camera.tscn" id="3_6rgxd"]
+[ext_resource type="PackedScene" uid="uid://cv1lbsndqulw0" path="res://scenes/hud.tscn" id="4_ws70o"]
+[ext_resource type="PackedScene" uid="uid://cmp07ct3s6jg5" path="res://scenes/reveal_effect.tscn" id="5_gkii3"]
 
 [node name="Node2D" type="Node2D" unique_id=194254067]
 script = ExtResource("1_16x7c")
@@ -30,3 +33,10 @@ offset_bottom = 180.0
 
 [node name="Player" parent="." unique_id=1534265688 instance=ExtResource("2_6rgxd")]
 position = Vector2(160, 100)
+
+[node name="Camera2D" parent="." unique_id=547461368 instance=ExtResource("3_6rgxd")]
+position = Vector2(160, 90)
+
+[node name="HUD" parent="." unique_id=1502186204 instance=ExtResource("4_ws70o")]
+
+[node name="RevealEffect" parent="." unique_id=1879624230 instance=ExtResource("5_gkii3")]
