@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://vfoua3lami7"]
+
+[ext_resource type="FontFile" uid="uid://w2ifq4061ees" path="res://fonts/PressStart2P-Regular.ttf" id="1_3shnc"]
+[ext_resource type="Script" uid="uid://ddk4atkakel8r" path="res://scenes/level_select.gd" id="1_p0wlc"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jy4o1"]
+font_size = 26
+
+[node name="LevelSelect" type="Node2D" unique_id=1820831898]
+script = ExtResource("1_p0wlc")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=160110596]
+offset_right = 320.0
+offset_bottom = 180.0
+color = Color(0.0627451, 0.050980393, 0.105882354, 1)
+
+[node name="TitleLabel" type="Label" parent="." unique_id=1174408521]
+modulate = Color(1, 0, 0, 1)
+self_modulate = Color(1, 0, 0, 1)
+offset_right = 138.0
+offset_bottom = 37.0
+theme_override_colors/font_color = Color(0.9137255, 0.7254902, 0.37254903, 1)
+theme_override_fonts/font = ExtResource("1_3shnc")
+text = "ROCK RUSH"
+label_settings = SubResource("LabelSettings_jy4o1")
+
+[node name="SubtitleLabel" type="Label" parent="." unique_id=894056829]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="LevelGrid" type="GridContainer" parent="." unique_id=767334686]
+offset_left = 32.0
+offset_top = 58.0
+offset_right = 288.0
+offset_bottom = 128.0
+theme_override_constants/h_separation = 9
+theme_override_constants/v_separation = 10
+columns = 5
+
+[node name="SecretLevelButton" type="Button" parent="." unique_id=1600926603]
+offset_left = 138.0
+offset_top = 138.0
+offset_right = 182.0
+offset_bottom = 169.0
+theme_override_colors/font_disabled_color = Color(0.53333336, 0.53333336, 0.53333336, 1)
+theme_override_fonts/font = ExtResource("1_3shnc")
+theme_override_font_sizes/font_size = 12
+disabled = true
+text = "???"
