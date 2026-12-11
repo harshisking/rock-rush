@@ -9,7 +9,7 @@ func _ready():
 	level_completed = GameState.selected_level
 	 
 func _on_play_again_pressed():
-		GameState.selected_level = (level_completed+1)
+		GameState.start_level(level_completed+1)
 		get_tree().change_scene_to_file("res://scenes/main.tscn")
 
 func _on_level_select_pressed():

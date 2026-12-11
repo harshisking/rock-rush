@@ -15,6 +15,8 @@ func _process(delta: float) -> void:
 func _level_completed(level: int) -> void:
 	if level < 10:
 		get_tree().change_scene_to_file("res://scenes/level_completed.tscn")
+	elif level == 10:
+		GameState.start_level(11)
 
 func _on_player_death() -> void:
 	await get_tree().create_timer(1.5).timeout
