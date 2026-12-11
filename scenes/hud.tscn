@@ -2,6 +2,7 @@
 
 [ext_resource type="FontFile" uid="uid://w2ifq4061ees" path="res://fonts/PressStart2P-Regular.ttf" id="1_ahhtf"]
 [ext_resource type="Script" uid="uid://cn7npxtqij53e" path="res://scenes/hud.gd" id="1_oo0fn"]
+[ext_resource type="Texture2D" uid="uid://dijkwnupn8rn8" path="res://art/heart_full.png (2).png" id="3_5ysmq"]
 
 [node name="HUD" type="CanvasLayer" unique_id=1502186204]
 script = ExtResource("1_oo0fn")
@@ -66,3 +67,30 @@ theme_override_font_sizes/font_size = 8
 text = "0
 "
 horizontal_alignment = 1
+
+[node name="Heart1" type="TextureRect" parent="." unique_id=2015161324]
+offset_left = 4.0
+offset_top = 31.0
+offset_right = 20.0
+offset_bottom = 47.0
+texture = ExtResource("3_5ysmq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heart2" type="TextureRect" parent="." unique_id=626503042]
+offset_left = 22.0
+offset_top = 31.0
+offset_right = 38.0
+offset_bottom = 47.0
+texture = ExtResource("3_5ysmq")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heart3" type="TextureRect" parent="." unique_id=498836650]
+offset_left = 40.0
+offset_top = 31.0
+offset_right = 56.0
+offset_bottom = 47.0
+texture = ExtResource("3_5ysmq")
+expand_mode = 1
+stretch_mode = 5
