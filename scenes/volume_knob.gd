@@ -6,7 +6,7 @@ const MIN_LEVEL := 1
 const MAX_LEVEL := 10
 const START_ANGLE := -135.0
 const ANGLE_STEP := 30.0
-const TICK_RADIUS := 34.0
+const TICK_RADIUS := 38.0
 const COLOR_LIT := Color("#f5d33a")
 const COLOR_DIM := Color("#4a4560")
 

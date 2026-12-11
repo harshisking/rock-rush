@@ -1,3 +1,4 @@
-# Godot 4+ specific ignores
 .godot/
 /android/
+# Ignore only Godot Super WakaTime
+/addons/godot_super-wakatime/
