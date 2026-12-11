@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://m4htudjauwq"]
+
+[ext_resource type="PackedScene" uid="uid://nw5qeqefqbn" path="res://scenes/volume_knob.tscn" id="1_srtsv"]
+
+[node name="TestVolumeKnob" type="Node2D" unique_id=509057173]
+
+[node name="VolumeKnob" parent="." unique_id=978945597 instance=ExtResource("1_srtsv")]
+position = Vector2(166, 87)

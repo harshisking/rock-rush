@@ -2,33 +2,29 @@
 
 [ext_resource type="Script" uid="uid://cqrefyfjxjj68" path="res://scenes/volume_knob.gd" id="1_7x3nh"]
 [ext_resource type="FontFile" uid="uid://w2ifq4061ees" path="res://fonts/PressStart2P-Regular.ttf" id="2_5wqhv"]
+[ext_resource type="Texture2D" uid="uid://txy4bmtwjqmv" path="res://art/volume_knob.png" id="2_wu5tj"]
+[ext_resource type="Texture2D" uid="uid://ceo1kbauocyig" path="res://art/knob_pointer.png" id="3_sixm0"]
 
 [node name="VolumeKnob" type="Node2D" unique_id=978945597]
 script = ExtResource("1_7x3nh")
-metadata/_edit_group_ = true
 
 [node name="Ticks" type="Node2D" parent="." unique_id=639117854]
 
 [node name="Knob" type="Node2D" parent="." unique_id=1507013519]
 
-[node name="Body" type="ColorRect" parent="Knob" unique_id=1168887099]
-offset_left = -18.0
-offset_top = -18.0
-offset_right = 18.0
-offset_bottom = 18.0
-color = Color(0.7882353, 0.7647059, 0.8509804, 1)
+[node name="Body" type="Sprite2D" parent="Knob" unique_id=1084555895]
+scale = Vector2(2.09375, 2.09375)
+texture = ExtResource("2_wu5tj")
 
-[node name="Pointer" type="ColorRect" parent="Knob" unique_id=442660285]
-offset_left = -2.0
-offset_top = -18.0
-offset_right = 2.0
-offset_bottom = -2.0
-color = Color(0.8784314, 0.14117648, 0.36862746, 1)
+[node name="Pointer" type="Sprite2D" parent="Knob" unique_id=750182035]
+position = Vector2(4.7683716e-07, -8)
+scale = Vector2(0.734375, 1.3320311)
+texture = ExtResource("3_sixm0")
 
 [node name="LevelLabel" type="Label" parent="." unique_id=1544780578]
 offset_left = -20.0
-offset_top = 30.0
+offset_top = 33.0
 offset_right = 20.0
-offset_bottom = 53.0
+offset_bottom = 56.0
 theme_override_fonts/font = ExtResource("2_5wqhv")
 horizontal_alignment = 1
