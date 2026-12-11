@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bsxi2150paojl" path="res://scenes/game_over.gd" id="1_wqhvx"]
 [ext_resource type="FontFile" uid="uid://w2ifq4061ees" path="res://fonts/PressStart2P-Regular.ttf" id="1_xeevv"]
+[ext_resource type="Texture2D" uid="uid://cky2guav1i2xs" path="res://art/classic_landscape.png" id="2_tbwuq"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_jy4o1"]
 font_size = 26
@@ -9,10 +10,14 @@ font_size = 26
 [node name="GameOver" type="Node2D" unique_id=1820831898]
 script = ExtResource("1_wqhvx")
 
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=412744695]
+position = Vector2(160, 90)
+texture = ExtResource("2_tbwuq")
+
 [node name="ColorRect" type="ColorRect" parent="." unique_id=160110596]
 offset_right = 320.0
 offset_bottom = 180.0
-color = Color(0.0627451, 0.050980393, 0.105882354, 1)
+color = Color(0.0627451, 0.050980393, 0.105882354, 0.37254903)
 
 [node name="Label" type="Label" parent="." unique_id=1174408521]
 modulate = Color(1, 0, 0, 1)

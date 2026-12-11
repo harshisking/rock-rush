@@ -2,6 +2,7 @@
 
 [ext_resource type="FontFile" uid="uid://w2ifq4061ees" path="res://fonts/PressStart2P-Regular.ttf" id="1_3shnc"]
 [ext_resource type="Script" uid="uid://ddk4atkakel8r" path="res://scenes/level_select.gd" id="1_p0wlc"]
+[ext_resource type="PackedScene" uid="uid://nw5qeqefqbn" path="res://scenes/volume_knob.tscn" id="3_2epne"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_jy4o1"]
 font_size = 26
@@ -10,6 +11,7 @@ font_size = 26
 script = ExtResource("1_p0wlc")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=160110596]
+visible = false
 offset_right = 320.0
 offset_bottom = 180.0
 color = Color(0.0627451, 0.050980393, 0.105882354, 1)
@@ -24,20 +26,33 @@ theme_override_fonts/font = ExtResource("1_3shnc")
 text = "ROCK RUSH"
 label_settings = SubResource("LabelSettings_jy4o1")
 
-[node name="SubtitleLabel" type="Label" parent="." unique_id=894056829]
-offset_right = 40.0
-offset_bottom = 23.0
+[node name="VolumeKnob" parent="." unique_id=978945597 instance=ExtResource("3_2epne")]
+position = Vector2(60, 90)
 
-[node name="LevelGrid" type="GridContainer" parent="." unique_id=767334686]
-offset_left = 32.0
-offset_top = 58.0
-offset_right = 288.0
-offset_bottom = 128.0
-theme_override_constants/h_separation = 9
-theme_override_constants/v_separation = 10
-columns = 5
+[node name="ADLabel" type="Label" parent="." unique_id=1749907769]
+offset_left = 36.0
+offset_top = 120.0
+offset_right = 86.0
+offset_bottom = 130.0
+theme_override_colors/font_color = Color(0.5409905, 0.5409905, 0.5409905, 1)
+theme_override_fonts/font = ExtResource("1_3shnc")
+theme_override_font_sizes/font_size = 10
+text = "A   D"
+horizontal_alignment = 1
 
-[node name="SecretLevelButton" type="Button" parent="." unique_id=1600926603]
+[node name="TextLabel" type="Label" parent="." unique_id=2144501397]
+offset_left = 138.0
+offset_top = 76.0
+offset_right = 318.0
+offset_bottom = 99.0
+theme_override_colors/font_color = Color(0.92359567, 0.65750444, 0.71019465, 1)
+theme_override_fonts/font = ExtResource("1_3shnc")
+theme_override_font_sizes/font_size = 10
+text = "choose a volume on
+the knob"
+horizontal_alignment = 1
+
+[node name="StartButton" type="Button" parent="." unique_id=1798002753]
 offset_left = 138.0
 offset_top = 138.0
 offset_right = 182.0
@@ -45,5 +60,4 @@ offset_bottom = 169.0
 theme_override_colors/font_disabled_color = Color(0.53333336, 0.53333336, 0.53333336, 1)
 theme_override_fonts/font = ExtResource("1_3shnc")
 theme_override_font_sizes/font_size = 12
-disabled = true
-text = "???"
+text = "start"

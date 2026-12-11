@@ -6,32 +6,63 @@
 [node name="HUD" type="CanvasLayer" unique_id=1502186204]
 script = ExtResource("1_oo0fn")
 
-[node name="ScoreLabel" type="Label" parent="." unique_id=1682199657]
-offset_left = 240.0
+[node name="ScoreTextLabel" type="Label" parent="." unique_id=1682199657]
+offset_left = 289.0
 offset_top = 2.0
-offset_right = 309.0
-offset_bottom = 51.0
+offset_right = 319.0
+offset_bottom = 17.0
 theme_override_fonts/font = ExtResource("1_ahhtf")
-theme_override_font_sizes/font_size = 8
-text = "SCORE:  0
+theme_override_font_sizes/font_size = 6
+text = "SCORE
 "
 
-[node name="LevelLabel" type="Label" parent="." unique_id=109124758]
-offset_left = 8.0
-offset_top = 2.0
-offset_right = 77.0
-offset_bottom = 51.0
+[node name="ScoreLabel" type="Label" parent="." unique_id=370626794]
+offset_left = 289.0
+offset_top = 13.0
+offset_right = 319.0
+offset_bottom = 32.0
 theme_override_fonts/font = ExtResource("1_ahhtf")
 theme_override_font_sizes/font_size = 8
-text = "LEVEL: 1
+text = "0
+"
+horizontal_alignment = 1
+
+[node name="LevelTextLabel" type="Label" parent="." unique_id=109124758]
+offset_top = 2.0
+offset_right = 30.0
+offset_bottom = 17.0
+theme_override_fonts/font = ExtResource("1_ahhtf")
+theme_override_font_sizes/font_size = 6
+text = "LEVEL
 "
 
-[node name="TimerLabel" type="Label" parent="." unique_id=717604190]
-offset_left = 128.0
-offset_top = 2.0
-offset_right = 200.0
-offset_bottom = 51.0
+[node name="LevelLabel" type="Label" parent="." unique_id=1724416911]
+offset_top = 13.0
+offset_right = 28.0
+offset_bottom = 32.0
 theme_override_fonts/font = ExtResource("1_ahhtf")
 theme_override_font_sizes/font_size = 8
-text = "Timer: 30
+text = "0
 "
+horizontal_alignment = 1
+
+[node name="TimerTextLabel" type="Label" parent="." unique_id=717604190]
+offset_left = 147.0
+offset_top = 2.0
+offset_right = 177.0
+offset_bottom = 17.0
+theme_override_fonts/font = ExtResource("1_ahhtf")
+theme_override_font_sizes/font_size = 6
+text = "TIMER
+"
+
+[node name="TimerLabel" type="Label" parent="." unique_id=1279732175]
+offset_left = 149.0
+offset_top = 13.0
+offset_right = 177.0
+offset_bottom = 32.0
+theme_override_fonts/font = ExtResource("1_ahhtf")
+theme_override_font_sizes/font_size = 8
+text = "0
+"
+horizontal_alignment = 1
