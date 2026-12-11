@@ -16,12 +16,11 @@ func _level_completed(level: int) -> void:
 	if level < 10:
 		get_tree().change_scene_to_file("res://scenes/tests/test_level_completed.tscn")
 		await get_tree().create_timer(1.5).timeout
-		get_tree().change_scene_to_file("res://scenes/tests/test_level_select.tscn")
+		get_tree().change_scene_to_file("res://scenes/level_select.tscn")
 
 func _on_player_death() -> void:
 	await get_tree().create_timer(1.5).timeout
-	get_tree().change_scene_to_file("res://scenes/tests/test_game_over.tscn")
-
+	get_tree().change_scene_to_file("res://scenes/game_over.tscn")
 func _on_game_won()->void:
 	await get_tree().create_timer(1.5).timeout
-	get_tree().change_scene_to_file("res://scenes/tests/test_game_won.tscn")
+	get_tree().change_scene_to_file("res://scenes/victory.tscn")

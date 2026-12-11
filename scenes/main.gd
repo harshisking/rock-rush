@@ -1,14 +1,14 @@
 extends Node2D
 
-const HAZARDS = [
-preload("res://scenes/hazard_tomato.tscn"),
-preload("res://scenes/hazard_drumstick.tscn"),
-preload("res://scenes/hazard_poison.tscn")
-]
+const HAZARDS = {
+"tomato": preload("res://scenes/hazard_tomato.tscn"),
+"drumstick": preload("res://scenes/hazard_drumstick.tscn"),
+"poison": preload("res://scenes/hazard_poison.tscn")
+}
 @onready var spawn_timer: Timer = $Timer
 func _ready() ->void:
 	spawn_timer.timeout.connect(spawn_hazard)
-	GameState.start_level(GameState.selected_level)
+	GameState.start_level(maxi(1, GameState.selected_level))
 	spawn_timer.start(GameState.get_spawn_interval())
 	
 func spawn_hazard() -> void:
@@ -18,7 +18,11 @@ func spawn_hazard() -> void:
 		return
 
 	var point: Marker2D = points.pick_random()
-	var hazard_scene: PackedScene = HAZARDS.pick_random()
+	var allowed = GameState.get_allowed_hazards(GameState.volume)
+	if allowed.is_empty():
+		return
+	var hazard_name = allowed.pick_random()
+	var hazard_scene: PackedScene = HAZARDS[hazard_name]
 	var hazard = hazard_scene.instantiate()
 	
 	hazard.setup(GameState.get_hazard_speed())
