@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://dq4yyfi1akgea" path="res://art/player_left.png" id="2_qhqgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jy4o1"]
-size = Vector2(30, 26)
+size = Vector2(22, 24)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_jy4o1"]
 animations = [{
@@ -31,6 +31,7 @@ collision_layer = 2
 script = ExtResource("1_3vyb7")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1304653510]
+position = Vector2(-1, 0)
 shape = SubResource("RectangleShape2D_jy4o1")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2065727583]

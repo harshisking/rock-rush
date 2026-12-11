@@ -14,9 +14,7 @@ func _process(delta: float) -> void:
 
 func _level_completed(level: int) -> void:
 	if level < 10:
-		get_tree().change_scene_to_file("res://scenes/tests/test_level_completed.tscn")
-		await get_tree().create_timer(1.5).timeout
-		get_tree().change_scene_to_file("res://scenes/level_select.tscn")
+		get_tree().change_scene_to_file("res://scenes/level_completed.tscn")
 
 func _on_player_death() -> void:
 	await get_tree().create_timer(1.5).timeout
