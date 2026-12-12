@@ -9,9 +9,9 @@ script = ExtResource("1_oo0fn")
 
 [node name="ScoreTextLabel" type="Label" parent="." unique_id=1682199657]
 offset_left = 289.0
-offset_top = 2.0
+offset_top = 21.0
 offset_right = 319.0
-offset_bottom = 17.0
+offset_bottom = 36.0
 theme_override_fonts/font = ExtResource("1_ahhtf")
 theme_override_font_sizes/font_size = 6
 text = "SCORE
@@ -19,9 +19,9 @@ text = "SCORE
 
 [node name="ScoreLabel" type="Label" parent="." unique_id=370626794]
 offset_left = 289.0
-offset_top = 13.0
+offset_top = 32.0
 offset_right = 319.0
-offset_bottom = 32.0
+offset_bottom = 51.0
 theme_override_fonts/font = ExtResource("1_ahhtf")
 theme_override_font_sizes/font_size = 8
 text = "0
@@ -29,18 +29,18 @@ text = "0
 horizontal_alignment = 1
 
 [node name="LevelTextLabel" type="Label" parent="." unique_id=109124758]
-offset_top = 2.0
+offset_top = 21.0
 offset_right = 30.0
-offset_bottom = 17.0
+offset_bottom = 36.0
 theme_override_fonts/font = ExtResource("1_ahhtf")
 theme_override_font_sizes/font_size = 6
 text = "LEVEL
 "
 
 [node name="LevelLabel" type="Label" parent="." unique_id=1724416911]
-offset_top = 13.0
+offset_top = 32.0
 offset_right = 28.0
-offset_bottom = 32.0
+offset_bottom = 51.0
 theme_override_fonts/font = ExtResource("1_ahhtf")
 theme_override_font_sizes/font_size = 8
 text = "0
@@ -49,9 +49,9 @@ horizontal_alignment = 1
 
 [node name="TimerTextLabel" type="Label" parent="." unique_id=717604190]
 offset_left = 147.0
-offset_top = 2.0
+offset_top = 21.0
 offset_right = 177.0
-offset_bottom = 17.0
+offset_bottom = 36.0
 theme_override_fonts/font = ExtResource("1_ahhtf")
 theme_override_font_sizes/font_size = 6
 text = "TIMER
@@ -59,9 +59,9 @@ text = "TIMER
 
 [node name="TimerLabel" type="Label" parent="." unique_id=1279732175]
 offset_left = 149.0
-offset_top = 13.0
+offset_top = 32.0
 offset_right = 177.0
-offset_bottom = 32.0
+offset_bottom = 51.0
 theme_override_fonts/font = ExtResource("1_ahhtf")
 theme_override_font_sizes/font_size = 8
 text = "0
@@ -69,28 +69,28 @@ text = "0
 horizontal_alignment = 1
 
 [node name="Heart1" type="TextureRect" parent="." unique_id=2015161324]
-offset_left = 4.0
-offset_top = 31.0
-offset_right = 20.0
-offset_bottom = 47.0
+offset_left = 2.0
+offset_top = 44.0
+offset_right = 18.0
+offset_bottom = 60.0
 texture = ExtResource("3_5ysmq")
 expand_mode = 1
 stretch_mode = 5
 
 [node name="Heart2" type="TextureRect" parent="." unique_id=626503042]
-offset_left = 22.0
-offset_top = 31.0
-offset_right = 38.0
-offset_bottom = 47.0
+offset_left = 15.0
+offset_top = 44.0
+offset_right = 31.0
+offset_bottom = 60.0
 texture = ExtResource("3_5ysmq")
 expand_mode = 1
 stretch_mode = 5
 
 [node name="Heart3" type="TextureRect" parent="." unique_id=498836650]
-offset_left = 40.0
-offset_top = 31.0
-offset_right = 56.0
-offset_bottom = 47.0
+offset_left = 28.0
+offset_top = 44.0
+offset_right = 44.0
+offset_bottom = 60.0
 texture = ExtResource("3_5ysmq")
 expand_mode = 1
 stretch_mode = 5

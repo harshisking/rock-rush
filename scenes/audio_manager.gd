@@ -40,6 +40,8 @@ func _ready() -> void:
 	GameState.player_died.connect(_on_player_died)
 	GameState.game_won.connect(_on_game_won)
 	GameState.volume_11_revealed.connect(_on_volume_11_revealed)
+	
+	get_tree().node_added.connect(_on_node_added)
 
 
 func play_sfx(sound_name:String) -> void:
@@ -119,3 +121,10 @@ func _set_game_music_db(target_db:float, fade:float) -> void:
 	tween.tween_method(
 		func(v:float): AudioServer.set_bus_volume_db(idx, v),
 		AudioServer.get_bus_volume_db(idx), target_db, fade)
+
+func _on_node_added(node: Node)->void:
+	if node is BaseButton:
+		node.pressed.connect(_on_any_button_pressed)
+		
+func _on_any_button_pressed()->void:
+	play_sfx("click")
