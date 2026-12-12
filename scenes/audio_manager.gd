@@ -11,10 +11,14 @@ const SOUNDS := {
 	"completed":"res://audio/sfx_completed.wav"
 }
 const MUSIC_PATH := "res://audio/main_music.ogg"
+const MENU_MUSIC_PATH := "res://audio/menu_music.ogg"
 const SOUND_POOL_SIZE := 6
+const MUSIC_DB_NORMAL := -30.0
+const MUSIC_DB_FINALE := -23.0
 
 var _pool:Array[AudioStreamPlayer] = []
 var _music_player: AudioStreamPlayer
+var _menu_player: AudioStreamPlayer
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	for i in SOUND_POOL_SIZE:
@@ -24,8 +28,12 @@ func _ready() -> void:
 		_pool.append(p)
 	
 	_music_player = AudioStreamPlayer.new()
-	_music_player.bus = "Music"
+	_music_player.bus = "GameMusic"
 	add_child(_music_player)
+	
+	_menu_player = AudioStreamPlayer.new()
+	_menu_player.bus = "MenuMusic"
+	add_child(_menu_player)
 	
 	GameState.level_started.connect(_on_level_started)
 	GameState.level_completed.connect(_on_level_completed)
@@ -61,13 +69,29 @@ func play_music() -> void:
 	_music_player.stream = load(MUSIC_PATH)
 	_music_player.play()
 	
+func play_menu_music()->void:
+	if _menu_player.playing:
+		return
+	if not ResourceLoader.exists(MENU_MUSIC_PATH):
+		push_warning("AudioManager: missing music " + MENU_MUSIC_PATH)
+		return
+	_menu_player.stream = load(MENU_MUSIC_PATH)
+	_menu_player.play()
+
+func stop_menu_music()->void:
+	_menu_player.stop()
 func stop_music() -> void:
 	_music_player.stop()
 	
 # Handling sum signalsssss
 
-func _on_level_started(_level:int)->void:
+func _on_level_started(level:int)->void:
+	stop_menu_music()
 	play_music()
+	if level == 11:
+		_set_game_music_db(MUSIC_DB_FINALE,0.3)
+	else:
+		_set_game_music_db(MUSIC_DB_NORMAL,0.05)
 
 func _on_level_completed(level:int)->void:
 	if level < 10:
@@ -84,3 +108,14 @@ func _on_game_won()->void:
 
 func _on_volume_11_revealed()->void:
 	play_sfx("reveal11")
+
+func _set_game_music_db(target_db:float, fade:float) -> void:
+	var idx := AudioServer.get_bus_index("GameMusic")
+	if idx == -1:
+		push_warning("AudioManager: no GameMusic bus")
+		return
+	
+	var tween := create_tween()
+	tween.tween_method(
+		func(v:float): AudioServer.set_bus_volume_db(idx, v),
+		AudioServer.get_bus_volume_db(idx), target_db, fade)
