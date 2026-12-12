@@ -5,7 +5,7 @@ const START_LIVES := 3
 const EARLY_TIME := 30.0
 const MID_TIME := 40.0
 const HIGH_TIME := 45.0
-const TIME_11 := 55
+const TIME_11 := 45.0
 
 var selected_level:int
 var volume:int
