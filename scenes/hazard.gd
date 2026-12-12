@@ -7,6 +7,9 @@ var direction:Vector2 = Vector2.UP
 const BACK_WALL_Y := 34 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	if not GameState.running:
+		queue_free()
+		return
 	add_to_group("hazards")
 	body_entered.connect(_on_body_entered)
 
@@ -15,6 +18,9 @@ func setup(new_speed: float) -> void: # speed setter function
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	if not GameState.running:
+		queue_free()
+		return
 	position += direction * speed * delta
 	if global_position.y <= BACK_WALL_Y:
 		_dodged()
