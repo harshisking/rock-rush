@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Rock Rush"
-run/main_scene="uid://bx2cicpbtw38n"
+run/main_scene="uid://vfoua3lami7"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
